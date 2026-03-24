@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-silk-red: #E65C63;
+  --color-lotus-pink: #F2B6B8;
+  --color-jade-green: #7FA7A3;
+  --color-imperial-gold: #D6A75A;
+  --color-silk-white: #F7F3F1;
+  --color-mist-pink: #FCE9EA;
+  --color-primary-text: #2B2B2B;
+  --color-secondary-text: #6B6B6B;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+@layer base {
+  body {
+    @apply bg-silk-white text-primary-text font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
